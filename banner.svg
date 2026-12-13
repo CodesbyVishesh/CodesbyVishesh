@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b1f3b"/>
+      <stop offset="55%" stop-color="#c2516b"/>
+      <stop offset="100%" stop-color="#f6a35b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="260" fill="url(#sky)"/>
+  <circle cx="500" cy="150" r="60" fill="#ffd27a" opacity="0.9"/>
+  <polygon points="0,260 0,170 90,110 170,165 260,95 360,170 460,120 560,175 660,100 760,165 860,115 1000,175 1000,260" fill="#5a2c5e"/>
+  <polygon points="0,260 0,200 120,150 230,200 340,160 470,210 600,165 720,205 840,170 1000,210 1000,260" fill="#2e1a47"/>
+  <polygon points="0,260 0,225 150,205 300,230 450,210 620,235 800,215 1000,230 1000,260" fill="#120a24"/>
+  <text x="500" y="105" text-anchor="middle" font-family="Courier New, monospace" font-size="38" font-weight="bold" fill="#ffffff">Hi, I'm Vishesh</text>
+  <text x="500" y="140" text-anchor="middle" font-family="Courier New, monospace" font-size="20" fill="#ffe6c7">First-year engineering student</text>
+</svg>
